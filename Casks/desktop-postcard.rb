@@ -1,6 +1,6 @@
 cask "desktop-postcard" do
-  version "2.2.1"
-  sha256 "91fdbee3cd3185db8c86e928839023ff7a72dc52096d5aa71a492f4137c2d4a3"
+  version "2.2.2"
+  sha256 "f237280d2360c354160313278c6a63e2c916836bb5f26fe2d552bcad493755c5"
 
   url "https://github.com/desktop-postcard/desktop-postcard/releases/download/v#{version}/DesktopPostcard-#{version}.dmg"
   name "Desktop Postcard"
